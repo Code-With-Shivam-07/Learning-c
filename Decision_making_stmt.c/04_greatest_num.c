@@ -1,0 +1,22 @@
+# include <stdio.h>
+int main()
+{
+ int a , b , c;
+printf("Enter three num  :");
+scanf(" %d %d %d", &a, &b, &c);
+  
+if(a==b && b==c)
+{
+  printf(" All three num are equal %d \n",a);
+}else if (a>=b && a>=c)
+{
+  printf("%d is the greatest num \n", a);
+    }
+else if (b>=a && b>=c){
+    printf(" %d is the greatest num \n", b);
+}
+else{
+  printf("%d is the greastest num \n", c);
+}
+return 0;
+}
